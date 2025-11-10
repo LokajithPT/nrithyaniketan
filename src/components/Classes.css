@@ -1,0 +1,409 @@
+/* Classes Component Styles */
+.classes-section {
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  position: relative;
+  overflow: hidden;
+}
+
+.classes-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, rgba(212, 175, 55, 0.08) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.9) 100%);
+  z-index: 1;
+}
+
+.classes-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.classes-section .section-title h2,
+.classes-section .section-title p {
+  color: #d4af37;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-bottom: 4rem;
+  justify-items: stretch;
+  align-items: stretch;
+}
+
+.class-card {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(0, 0, 0, 0.85));
+  border: 2px solid #d4af37;
+  color: #fff;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25), inset 0 1px 0 rgba(255, 215, 0, 0.2);
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: left;
+  transition: all 0.4s ease;
+  height: auto;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.class-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ffd700, #d4af37, #ffd700);
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.class-card h3 {
+  color: #ffd700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-align: left;
+}
+
+.class-card p {
+  color: #f5f5f5;
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.class-meta {
+  display: flex;
+  justify-content: flex-start;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+  align-items: center;
+}
+
+.class-card .topics {
+  display: none;
+}
+
+.class-card .btn {
+  margin-top: auto;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+  align-self: flex-start;
+}
+
+.class-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.6), 0 20px 50px rgba(212, 175, 55, 0.4), inset 0 1px 0 rgba(255, 215, 0, 0.3);
+  border-color: #ffd700;
+}
+
+.class-meta {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.age-group, .duration {
+  background: linear-gradient(135deg, #ffd700, #d4af37);
+  color: #000;
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.3);
+  font-size: 0.75rem;
+  box-shadow: 0 2px 6px rgba(212, 175, 55, 0.3);
+}
+
+.topics h4 {
+  color: #8b4513;
+  margin-bottom: 0.5rem;
+}
+
+.topics ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.topics li {
+  padding: 0.25rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.topics li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #c9302c;
+  font-weight: bold;
+}
+
+.schedule-section {
+  margin-bottom: 3rem;
+}
+
+.schedule-section h3 {
+  text-align: center;
+  color: #ffd700;
+  margin-bottom: 3rem;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+  font-size: 2rem;
+}
+
+.schedule-table {
+  overflow-x: auto;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  justify-items: center;
+}
+
+.schedule-card {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 0, 0, 0.8));
+  border: 2px solid #d4af37;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.schedule-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(212, 175, 55, 0.3);
+  border-color: #ffd700;
+}
+
+.schedule-day {
+  color: #ffd700;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.schedule-time {
+  color: #f5f5f5;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.schedule-table th {
+  background: linear-gradient(135deg, #d4af37, #b8860b);
+  color: #000;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.3);
+}
+
+.schedule-table tr:last-child td {
+  border-bottom: none;
+}
+
+.enrollment-info {
+  margin-top: 3rem;
+}
+
+.enrollment-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.detail-item h4 {
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.enrollment-info .card {
+  width: 100%;
+  max-width: none;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 0, 0, 0.8));
+  border: 2px solid #d4af37;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+}
+
+@media (max-width: 768px) {
+  .classes-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .class-card {
+    padding: 1rem;
+    min-height: 220px;
+    text-align: center;
+  }
+  
+  .class-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .class-card p {
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .class-card .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+  
+  .schedule-section h3 {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+  
+  .schedule-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .schedule-card {
+    padding: 1.5rem;
+  }
+  
+  .schedule-day {
+    font-size: 1.1rem;
+  }
+  
+  .schedule-time {
+    font-size: 0.95rem;
+  }
+  
+  .enrollment-details {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .enrollment-info .card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .enrollment-info .card h3 {
+    font-size: 1.4rem;
+  }
+  
+  .enrollment-info .card p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .classes-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .class-card {
+    padding: 1.2rem;
+    min-height: 250px;
+  }
+  
+  .class-card h3 {
+    font-size: 1.2rem;
+  }
+  
+  .class-card p {
+    font-size: 0.9rem;
+  }
+  
+  .class-card .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+  }
+  
+  .schedule-section h3 {
+    font-size: 1.4rem;
+  }
+  
+  .schedule-card {
+    padding: 1.2rem;
+  }
+  
+  .schedule-day {
+    font-size: 1rem;
+  }
+  
+  .schedule-time {
+    font-size: 0.9rem;
+  }
+  
+  .enrollment-info .card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .enrollment-info .card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .enrollment-info .card p {
+    font-size: 0.95rem;
+  }
+  
+  .detail-item h4 {
+    font-size: 1rem;
+  }
+  
+  .detail-item p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 1400px) {
+  .classes-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .classes-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .enrollment-details {
+    grid-template-columns: 1fr;
+  }
+}

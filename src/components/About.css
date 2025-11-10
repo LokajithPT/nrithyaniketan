@@ -1,0 +1,207 @@
+/* About Component Styles */
+.about-section {
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, rgba(212, 175, 55, 0.05) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.8) 100%);
+  z-index: 1;
+}
+
+.about-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.about-section .section-title h2,
+.about-section .section-title p {
+  color: #d4af37;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-text h3 {
+  color: #d4af37;
+  margin: 2rem 0 1rem 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.about-text ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.about-text li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.about-text li:before {
+  content: "✨";
+  position: absolute;
+  left: 0;
+  color: #d4af37;
+}
+
+.guru-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.guru-card {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(201, 48, 44, 0.05));
+  padding: 2rem;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.guru-card {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 0, 0, 0.8));
+  padding: 2rem;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+  color: #f5f5f5;
+}
+
+.guru-card h4 {
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.guru-card p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #f5f5f5;
+}
+
+.guru-card strong {
+  color: #d4af37;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.about-features .card {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 0, 0, 0.8));
+  border-radius: 10px;
+  padding: 2.5rem 2rem;
+  border: 2px solid #d4af37;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+  transition: transform 0.3s ease;
+  color: #f5f5f5;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+
+@media (max-width: 768px) {
+  .about-content {
+    gap: 2rem;
+  }
+  
+  .about-text h3 {
+    font-size: 1.3rem;
+    margin: 1.5rem 0 0.8rem 0;
+  }
+  
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .guru-section {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+  }
+  
+  .guru-card {
+    padding: 1.5rem;
+  }
+  
+  .guru-card h4 {
+    font-size: 1.2rem;
+  }
+  
+  .guru-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  
+  .about-features {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .about-features .card {
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-text h3 {
+    font-size: 1.2rem;
+    margin: 1rem 0 0.6rem 0;
+  }
+  
+  .about-text p {
+    font-size: 0.95rem;
+  }
+  
+  .guru-card {
+    padding: 1.2rem;
+  }
+  
+  .guru-card h4 {
+    font-size: 1.1rem;
+  }
+  
+  .guru-card p {
+    font-size: 0.9rem;
+  }
+  
+  .about-features .card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .about-features .card h3 {
+    font-size: 1.1rem;
+  }
+  
+  .about-features .card p {
+    font-size: 0.9rem;
+  }
+}
